@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLOG</title>
+    <style>
+        header {
+            background-color: rgb(22, 104, 104);
+            color: #FFFFFF;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+            border: 5px solid rgb(3, 41, 41);
+        }
+        main {
+            background-color: #FFFFFF;
+            color: rgb(6, 51, 51);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        article {
+            display: flex;
+        }
+         img {
+            width: 80px;
+            height: 80px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Conexão Musical</h1>
+        <p>Vou compartilhar curiosidades, novidades,
+            histórias de artistas, estilos musicais e recomendações de músicas para todos os gostos.
+        <p>
+    </header>
+    <main>
+        <article>
+            <img src="imagem-blog.png"
+                alt="Logotipo moderno e criativo para um blog de Música, apresentando notas musicais brilhantes combinadas com fones de ouvido
+        e elementos que representem diferentes estilos musicais. O design deve transmitir ritmo, emoção, criatividade e paixão pela música.
+        Utilizar cores vibrantes e harmoniosas, com um visual bonito e profissional. A imagem deve ter tamanho 80 x 80 pixels, em formato quadrado.">
+            <div>
+                <h2>Meu primeiro post</h2>
+                <p class="artigo-autor">Por: Kércia Nascimento</p>
+                <p>Sejam todos bem-vindos ao Conexão Musical!
+                    Preparem-se para embarcar nesse universo de sons e ritmos!</p>
+                <button>❤️ <span>0</span></button>
+                <button>🤣 <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="imagem-blog2.png"
+                alt="Esta imagem apresenta um fundo vibrante e colorido, com tons de azul, roxo, laranja e amarelo dispostos em faixas radiais e ondas
+                luminosas. No centro, destaca-se uma grande nota musical preta com um contorno branco brilhante, cercada por círculos concentricos que
+                lembram ondas sonoras ou um disco. Ao redor da nota central, flutuam várias notas musicais menores, claves de sol, pontos brilhantes e linhas que simulam equalizadores de áudio, criando um visual dinâmico e cheio de energia.">
+            <div>
+                <h2>Meu segundo post</h2>
+                <p class="artigo-autor">Por: Kércia Nascimento</p>
+                <p>Sintonize a sua frequência e venha com a gente! O som já começou por aqui e você é
+                o nosso convidado principal nessa jornada sonora.</p>
+                <button>❤️ <span>0</span></button>
+                <button>🤣 <span>0</span></button>
+            </div>
+        </article>
+    </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao) {
+        let curtiu = false;
+
+        botao.addEventListener("click", botaoClicado);
+
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span")
+
+            if (curtiu === false) {
+                texto.textContent++;
+                curtiu = true;
+            } else {
+                texto.textContent--;
+                curtiu = false;
+            }
+        }
+})
+</script>
+
+</html>
